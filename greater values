@@ -1,0 +1,16 @@
+public class day1 {
+    public static void main(String[]args){
+  int A=10;
+    int B=20;
+    int C=30;
+    if(A>B){
+        System.out.println("greater than A number");
+    }
+    else if(B>C){
+        System.out.println("greater than B number");
+    }
+    else{
+        System.out.println("greater than C number");
+    } 
+}
+}
